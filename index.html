@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual de Usuario - Tablero de Comunicación</title>
+    <style>
+        :root {
+            --primary-blue: #007bff;
+            --dark-blue: #0056b3;
+            --device-black: #222;
+            --text-color: #333;
+            --bg-color: #f4f6f9;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary-blue);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--device-black);
+            margin-bottom: 5px;
+            font-size: 2.2rem;
+        }
+
+        h2 {
+            color: var(--dark-blue);
+            font-size: 1.5rem;
+            margin-top: 30px;
+            border-left: 5px solid var(--primary-blue);
+            padding-left: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        /* Estilos para las imágenes */
+        .featured-image {
+            width: 100%;
+            max-width: 600px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .diagram-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            border: 1px solid #d1e3ff;
+            background: white;
+        }
+
+        .diagram-section {
+            background-color: #eef5ff;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border: 1px solid #d1e3ff;
+        }
+
+        .diagram-list {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 10px;
+            margin-top: 20px; /* Espacio extra entre la imagen y la lista */
+        }
+
+        .diagram-list li {
+            background: var(--white);
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-block;
+            width: 28px; /* Un poco más grande para mejor visibilidad */
+            height: 28px;
+            line-height: 28px;
+            background-color: var(--device-black);
+            color: white;
+            text-align: center;
+            border-radius: 50%;
+            margin-right: 15px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+
+        .step-box {
+            background-color: #fff;
+            border-left: 4px solid var(--primary-blue);
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .grid-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .menu-item {
+            background-color: #f8f9fa;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .menu-icon {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .alert-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .switch-control {
+            display: flex;
+            justify-content: space-around;
+            background: #eee;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 10px;
+            align-items: center;
+        }
+
+        .switch-side {
+            text-align: center;
+            font-weight: bold;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .shutdown-warning {
+            color: #721c24;
+            background-color: #f8d7da;
+            border: 1px solid #f5c6cb;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        strong {
+            color: var(--dark-blue);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>MANUAL DE USUARIO</h1>
+        <h3>Tablero de Comunicación Aumentativa</h3>
+        <p class="subtitle">Dirigido a: Padres, Cuidadores y Docentes.</p>
+    </header>
+
+    <img src="image_0.JPEG" alt="Vista general del Tablero de Comunicación Aumentativa" class="featured-image">
+
+
+    <section class="diagram-section">
+        <h3 style="margin-top:0; color: var(--dark-blue);">Identificación de Elementos</h3>
+        <p>Consulte el siguiente diagrama esquemático para ubicar los controles y puertos del dispositivo:</p>
+        
+        <img src="image_1.JPEG" alt="Diagrama de identificación de partes del dispositivo" class="diagram-image">
+
+        <ul class="diagram-list">
+            <li><span class="badge">1</span> Salida de Audio</li>
+            <li><span class="badge">2</span> Botón ON/OFF (LED)</li>
+            <li><span class="badge">3</span> Botón Estado de Carga</li>
+            <li><span class="badge">4</span> Display indicador de carga y puertos</li>
+            <li><span class="badge">5</span> Pantalla LCD Táctil 5"</li>
+            <li><span class="badge">6</span> Switch Momentáneo (3 posiciones)</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>1. Encendido y Bienvenida</h2>
+        <p>El sistema tiene una secuencia de inicio programada específica.</p>
+        
+        <div class="step-box">
+            <strong>1. Acción:</strong> Encienda el interruptor general.
+        </div>
+        <div class="step-box">
+            <strong>2. Espera:</strong> El sistema cargará el entorno gráfico.
+        </div>
+        <div class="step-box">
+            <strong>3. Confirmación:</strong> Cuando el software esté listo, ocurrirá lo siguiente:
+            <ul>
+                <li><strong>Pantalla:</strong> Aparecerá el texto <em>"¡HOLA! Preparando tu comunicador..."</em> en color azul sobre fondo blanco.</li>
+                <li><strong>Audio:</strong> Se escuchará un "HOLA" fuerte a través del parlante para confirmar que el audio funciona.</li>
+            </ul>
+        </div>
+        <div class="step-box">
+            <strong>4. Transición:</strong> Después de 3 segundos, aparecerá automáticamente el menú principal con las 4 categorías.
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Navegación (Interfaz Gráfica)</h2>
+        <p>La interfaz (Pantalla Táctil n.º 5) está dividida en 4 secciones principales. Al tocar una, se abre un submenú con opciones específicas:</p>
+
+        <div class="grid-menu">
+            <div class="menu-item">
+                <span class="menu-icon">🏠</span>
+                <strong>CASA</strong>
+                <p style="font-size: 0.9em; margin-top:5px;">Baño, Dormir, Comer, Jugar, Mamá, Sediento.</p>
+            </div>
+            <div class="menu-item">
+                <span class="menu-icon">🏫</span>
+                <strong>ESCUELA</strong>
+                <p style="font-size: 0.9em; margin-top:5px;">Baño escuela, Salir, Mi turno, Juguemos, Terminar, No te entiendo.</p>
+            </div>
+            <div class="menu-item">
+                <span class="menu-icon">😊</span>
+                <strong>SENTIMIENTOS</strong>
+                <p style="font-size: 0.9em; margin-top:5px;">Contento, Triste, Enfadado, Asustado, Cansado, Aburrido.</p>
+            </div>
+            <div class="menu-item">
+                <span class="menu-icon">🗣️</span>
+                <strong>CONVERSAR</strong>
+                <p style="font-size: 0.9em; margin-top:5px;">Hola, Adiós, Por favor, Gracias, Perdón, Déjame solo.</p>
+            </div>
+        </div>
+
+        <div class="alert-box">
+            <strong>Botones de Control:</strong>
+            <ul>
+                <li><strong>"Volver":</strong> Flecha para regresar al menú anterior.</li>
+                <li><strong>"Necesito Ayuda" (Signo ?):</strong> Al presionarlo, vocaliza inmediatamente la frase de emergencia.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>3. Comunicación Rápida (Palanca SÍ/NO)</h2>
+        <p>Si el niño necesita responder rápidamente preguntas puntuales sin mirar la pantalla, puede usar el <strong>Switch Momentáneo (Elemento n.º 6)</strong>:</p>
+        
+        <div class="switch-control">
+            <div class="switch-side" style="color: #28a745; border: 2px solid #28a745;">
+                LADO A<br>
+                <span style="font-size: 2em;">SÍ</span><br>
+                (Vocaliza "SÍ")
+            </div>
+            <div style="align-self: center; font-size: 3em; color: #999;">↔️</div>
+            <div class="switch-side" style="color: #dc3545; border: 2px solid #dc3545;">
+                LADO B<br>
+                <span style="font-size: 2em;">NO</span><br>
+                (Vocaliza "NO")
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>4. Apagado Correcto</h2>
+        <div class="shutdown-warning">
+            ⚠️ <strong>Importante:</strong> El sistema tiene un botón de apagado por software para proteger la memoria SD. Siga estos pasos estrictamente.
+        </div>
+        <ol style="margin-top: 20px; padding-left: 20px;">
+            <li style="margin-bottom: 10px;">Toque el botón <strong>"Apagar"</strong> en la pantalla principal.</li>
+            <li style="margin-bottom: 10px;">La pantalla se pondrá azul oscuro con el texto <em>"¡HASTA PRONTO! Apagando sistema..."</em>.</li>
+            <li style="margin-bottom: 10px;">El equipo dirá <strong>"ADIOS"</strong>.</li>
+            <li style="margin-bottom: 10px;">Espere 2.5 segundos a que la pantalla se apague totalmente.</li>
+            <li>Finalmente, corte la energía con el <strong>interruptor físico (Elemento n.º 2)</strong>.</li>
+        </ol>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Manual de Dispositivo de Comunicación Aumentativa.</p>
+    </footer>
+</div>
+
+</body>
+</html>
